@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="20" fill="#101010"/>
+  <rect x="8" y="8" width="112" height="112" rx="14" stroke="url(#gold)" stroke-width="2.5"/>
+  <rect x="15" y="15" width="98" height="98" rx="10" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="64" y="68" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="38" letter-spacing="2" fill="url(#gold)">96K</text>
+  <line x1="30" y1="80" x2="98" y2="80" stroke="url(#gold)" stroke-width="1.2" stroke-opacity="0.7"/>
+  <text x="64" y="96" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="9.5" letter-spacing="3.5" fill="#D8C3A5">STYLE STUDIO</text>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2DC8C"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#A8861E"/>
+    </linearGradient>
+  </defs>
+</svg>
